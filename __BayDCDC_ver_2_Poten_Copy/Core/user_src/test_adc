@@ -1,0 +1,5 @@
+In debug session, check in live expressions these variables ( ADC_VAL[NUM_CHANNELS],  adc_prev[NUM_CHANNELS], adc_prev[NUM_CHANNELS], adc_avg[NUM_CHANNELS] = {0}) should give some value when potentionmeter is connected to pins PA0, PA1, PC2, PC3) 
+which verify that these pins are configured as analog input pins.
+
+/*  function  void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc)  in main.c file   enable line HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);  check in salae logic analyzer it should toggle at 100 us  which verify that sampling is happening at 10khz. 
+  

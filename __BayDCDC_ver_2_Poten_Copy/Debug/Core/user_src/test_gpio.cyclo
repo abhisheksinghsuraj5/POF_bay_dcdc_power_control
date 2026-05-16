@@ -1,0 +1,7 @@
+../Core/user_src/test_gpio.c:21:6:Dout_Enable_verify	2
+../Core/user_src/test_gpio.c:44:6:status_LED_CV_Charge_verify	2
+../Core/user_src/test_gpio.c:66:6:status_LED_CC_Charge_verify	1
+../Core/user_src/test_gpio.c:76:6:status_LED_CC_Discharge_verify	2
+../Core/user_src/test_gpio.c:98:6:status_LED_CV_Discharge_verify	2
+../Core/user_src/test_gpio.c:121:6:Din_charge_discharge_verify	2
+../Core/user_src/test_gpio.c:134:6:Din_enable_verify	2

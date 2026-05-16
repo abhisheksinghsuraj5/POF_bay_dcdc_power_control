@@ -1,0 +1,2 @@
+../Core/user_src/adc.c:50:17:adc_smooth_counts	24	static
+../Core/user_src/adc.c:69:6:Process_ADC_Data	16	static

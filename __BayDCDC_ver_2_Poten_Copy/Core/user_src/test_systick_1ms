@@ -1,0 +1,37 @@
+write below code   in while(1) in main loop in main.c file  and check and  test pin A5 in saelae logic analyzer the digital output should give  1 ms toggling graph.
+ 
+ 
+ 	  if (timer_flag)
+	  {
+
+		  HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
+
+	  	  timer_flag = false;
+	  }
+ 
+
+
+
+  In stm32g4xx_it.c  the  void SysTick_Handler(void) has handled to make 1 ms loop.  if loop crossess 1 ms, the function void SysTick_Handler(void)  can be used to handle the issue of loop more than 1 ms.
+
+  
+  
+
+  
+  
+  
+  
+  
+ 
+ 
+ 
+ 
+ 
+ if (timer_flag)
+{
+	HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
+	
+	timer_flag = false;
+}
+
+  

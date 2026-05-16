@@ -1,0 +1,23 @@
+# Build output
+/Debug/
+/Release/
+
+
+# IDE-specific files
+*.launch
+.settings/
+.metadata/
+
+# Binaries and intermediate files
+*.elf
+*.bin
+*.hex
+*.map
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swn
